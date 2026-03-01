@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Home Screen */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.home-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.home-levels {
+  display: flex;
+  gap: 24px;
+}
+
+.level-card {
+  background: #16213e;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  padding: 32px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.15s;
+  width: 220px;
+  color: #e0e0e0;
+  font-family: inherit;
+}
+
+.level-card:hover,
+.level-card:focus-visible {
+  border-color: #4a6fa5;
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.level-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4a6fa5;
+}
+
+.level-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.level-desc {
+  font-size: 0.8rem;
+  color: #888;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Level Screens */
+
+.level-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: none;
+  border: 1px solid #444;
+  color: #aaa;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.back-btn:hover,
+.back-btn:focus-visible {
+  border-color: #888;
+  color: #e0e0e0;
+  outline: none;
+}
+
+/* Card */
+
+.card {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.chord-name {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.chord-name-fr {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #888;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Level 2 Actions */
+
+.reveal-btn {
+  background: #4a6fa5;
+  border: none;
+  color: #fff;
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.reveal-btn:hover,
+.reveal-btn:focus-visible {
+  background: #5a82be;
+  outline: none;
+}
+
+.level2-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.rate-btn {
+  border: none;
+  padding: 10px 28px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+.rate-btn:hover,
+.rate-btn:focus-visible {
+  opacity: 0.85;
+  outline: none;
+}
+
+.rate-wrong {
+  background: #a94442;
+}
+
+.rate-right {
+  background: #3c763d;
+}
+
+/* Chord Library (Level 1) */
+
+.chord-library {
+  height: 100vh;
+  overflow-y: auto;
+  padding: 60px 32px 32px;
+  width: 100%;
+}
+
+.tier-section {
+  margin-bottom: 40px;
+}
+
+.tier-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #4a6fa5;
+}
+
+.chord-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.chord-grid-item {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.chord-grid-item .chord-item-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.chord-grid-item .chord-item-name-fr {
+  font-size: 0.8rem;
+  color: #888;
+}
